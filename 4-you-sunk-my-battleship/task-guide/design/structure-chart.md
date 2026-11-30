@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: clipboard-list-check
 ---
 
 # Structure Chart
@@ -12,7 +12,7 @@ The following is an example of the rock collection system (not a real API by the
 
 <figure><img src="../../../.gitbook/assets/image (47).png" alt=""><figcaption><p>Example of a Rock Collection System with all subroutines and API Request</p></figcaption></figure>
 
-### Battleship
+### Activity: Battleship
 
 How do we structure it? What functions / subroutines do we need to include? Are there any control variables?
 
