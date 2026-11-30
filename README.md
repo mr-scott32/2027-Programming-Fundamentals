@@ -24,7 +24,7 @@ This is the section of the syllabus we will be covering:
 
 ### Testing, Debugging, Errors
 
-<table><thead><tr><th width="479.5999755859375">Lesson</th></tr></thead><tbody><tr><td><a href="3-theory-content/testing-and-debugging/testing-the-system/">Testing Data</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/testing-the-system/">System Testing</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/debugging/types-of-errors/">Types of Errors</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/debugging/python-debugger/">Python Debugger</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/debugging/vs-code-debugger/">VS Code Debugger</a></td></tr></tbody></table>
+<table><thead><tr><th width="479.5999755859375">Lesson</th></tr></thead><tbody><tr><td><a href="3-theory-content/testing-and-debugging/testing-the-system.md">Testing Data</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/testing-the-system.md">System Testing</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/types-of-errors/">Types of Errors</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/debugging/python-debugger/">Python Debugger</a></td></tr><tr><td><a href="3-theory-content/testing-and-debugging/debugging/vs-code-debugger/">VS Code Debugger</a></td></tr></tbody></table>
 
 ### Computational Thinking, Version Control, Number Systems
 
