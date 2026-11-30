@@ -41,4 +41,4 @@ This lets you see what values the program is actually using.
 
 ***
 
-[← Previous: Testing The Complete Game](../../development/00-start-here/30-testing-the-complete-game.md) | [Contents](../../development/00-start-here/) | [Next: Important Python Skills You Have Used →](../../development/00-start-here/32-important-python-skills-you-have-used.md)
+[← Previous: Testing The Complete Game](/broken/pages/aIkHdJOHsqWxTed5HGSm) | [Contents](../../development/00-start-here/) | [Next: Important Python Skills You Have Used →](/broken/pages/58xA4o3T3RQ95QfVJbvt)

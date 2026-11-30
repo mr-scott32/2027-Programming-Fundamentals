@@ -51,4 +51,4 @@ Notice that the win and lose checks happen **inside the game loop**.
 
 ***
 
-[← Previous: Passing The Results Between Functions](../../development/00-start-here/26-passing-the-results-between-functions.md) | [Contents](../../development/00-start-here/) | [Next: Building Main →](../../development/00-start-here/28-building-main.md)
+[← Previous: Passing The Results Between Functions](/broken/pages/eUuSHXYgyNz9BxEugY88) | [Contents](../../development/00-start-here/) | [Next: Building Main →](/broken/pages/ZjkbwCinRGlcZN7GWzAC)

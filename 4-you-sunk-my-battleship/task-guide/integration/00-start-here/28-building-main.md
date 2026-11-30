@@ -32,4 +32,4 @@ The purpose of your functions is to keep the individual tasks separate.
 
 ***
 
-[← Previous: The Main Game Loop](../../development/00-start-here/27-the-main-game-loop.md) | [Contents](../../development/00-start-here/) | [Next: Calling Main →](../../development/00-start-here/29-calling-main.md)
+[← Previous: The Main Game Loop](/broken/pages/UnpSWbrjQF5wZdFM3zkJ) | [Contents](../../development/00-start-here/) | [Next: Calling Main →](/broken/pages/6ECVQ5zaCy3JFNeEnRO5)

@@ -113,4 +113,4 @@ Add error handling and test the complete game.
 
 ***
 
-[← Previous: Important Python Skills You Have Used](../../development/00-start-here/32-important-python-skills-you-have-used.md) | [Contents](../../development/00-start-here/) | [Next: Final Challenge →](../../development/00-start-here/34-final-challenge.md)
+[← Previous: Important Python Skills You Have Used](/broken/pages/58xA4o3T3RQ95QfVJbvt) | [Contents](../../development/00-start-here/) | [Next: Final Challenge →](/broken/pages/EdEIpxQ5dWF6CRrgJqjC)

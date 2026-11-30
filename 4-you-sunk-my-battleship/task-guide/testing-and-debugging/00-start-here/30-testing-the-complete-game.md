@@ -66,4 +66,4 @@ Perform the same type of testing for `CheckLose`.
 
 ***
 
-[← Previous: Calling Main](29-calling-main.md) | [Contents](./) | [Next: Debugging →](31-debugging.md)
+[← Previous: Calling Main](/broken/pages/6ECVQ5zaCy3JFNeEnRO5) | [Contents](../../development/00-start-here/) | [Next: Debugging →](/broken/pages/SoFJIMNLxYH7VSYvOASk)

@@ -13,4 +13,4 @@ For this project, this should be at the bottom of your program.
 
 ***
 
-[← Previous: Building Main](../../development/00-start-here/28-building-main.md) | [Contents](../../development/00-start-here/) | [Next: Testing The Complete Game →](../../development/00-start-here/30-testing-the-complete-game.md)
+[← Previous: Building Main](/broken/pages/ZjkbwCinRGlcZN7GWzAC) | [Contents](../../development/00-start-here/) | [Next: Testing The Complete Game →](/broken/pages/aIkHdJOHsqWxTed5HGSm)

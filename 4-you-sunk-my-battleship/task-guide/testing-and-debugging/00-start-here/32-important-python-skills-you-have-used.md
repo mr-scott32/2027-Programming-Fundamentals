@@ -175,4 +175,4 @@ print(f'Placing a {ship}.')
 
 ***
 
-[← Previous: Debugging](31-debugging.md) | [Contents](./) | [Next: The Development Order →](33-the-development-order.md)
+[← Previous: Debugging](/broken/pages/SoFJIMNLxYH7VSYvOASk) | [Contents](../../development/00-start-here/) | [Next: The Development Order →](/broken/pages/tj0Ig7Wz2wBXWUQvHDcr)
